@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment variables (contains API keys)
+.env
+.env.local
+.env.*
+
+# Build output
+dist/
+
+# Debug screenshots from Playwright
+debug-*.png
+
+# Playwright artifacts
+test-*.png
+trace.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Cursor
+.cursor/

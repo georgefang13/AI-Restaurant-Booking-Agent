@@ -1,0 +1,29 @@
+{
+  "name": "AI-Agents",
+  "version": "1.0.0",
+  "description": "AI-powered restaurant booking agent using OpenTable",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "start:debug": "DEBUG=1 tsx src/index.ts",
+    "booking": "tsx src/index.ts",
+    "test:playwright": "tsx src/test-playwright.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ai", "agent", "opentable", "booking", "restaurant"],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.2",
+  "dependencies": {
+    "ai": "^6.0.79",
+    "dotenv": "^17.2.4",
+    "playwright": "^1.52.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
