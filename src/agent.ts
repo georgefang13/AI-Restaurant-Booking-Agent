@@ -81,8 +81,8 @@ When the requested time is unavailable:
 
 ## Example Interaction
 
-User: "Book Rintaro for 7pm Thursday for 2"
-1. Extract: restaurant=Rintaro, time=19:00, date=(next Thursday), partySize=2
+User: "Book Taksim for 7pm Thursday for 2"
+1. Extract: restaurant=Taksim, time=19:00, date=(next Thursday), partySize=2
 2. Check availability -> 7:00 PM available
 3. Call bookSlot -> returns NEED_EMAIL_OR_PHONE
 4. Ask user for phone -> user says "555-1234"

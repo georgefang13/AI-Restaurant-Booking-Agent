@@ -24,7 +24,7 @@ async function main() {
   console.log('🍽️  OpenTable Booking Agent');
   console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━');
   console.log('I can help you make restaurant reservations on OpenTable.');
-  console.log('Try: "Book Rintaro for 7pm Thursday for 2"');
+  console.log('Try: "Book Taksim for 7pm Thursday for 2"');
   console.log('Type "quit" or press Ctrl+C to exit.\n');
 
   while (true) {
